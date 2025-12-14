@@ -87,7 +87,6 @@ int main() {
     }
 
     fclose(outfile);
-    
     printf("\nBenchmark finished. Data saved to %s.\n", OUTPUT_FILENAME);
 
     return 0;
